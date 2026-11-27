@@ -77,8 +77,7 @@ python run_ensemble.py --mode nms --source my_video.mp4    # or any video file
 python benchmark.py --source 0 --duration 60               # all 4 configurations, summary table
 ```
 
-`export_models.py` prints the model sizes, so you can check the 4× reduction yourself:
-
+`export_models.py` That is roughly a 3.2–3.4× reduction from OpenVINO FP32 to INT8 (the original study reported about 4×, 12 MB → 3 MB). The exact size depends on the library versions used for export.
 ```
 model       PyTorch FP32  OpenVINO FP32  OpenVINO INT8
 yolo11n              5.6           10.9            3.4
