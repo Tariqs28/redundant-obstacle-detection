@@ -2,7 +2,7 @@
 
 **Two quantised YOLO models cross-check each other in real time on a CPU-only edge device, so a single detector failure is no longer a single point of failure.**
 
-![Tests](https://github.com/YOUR-USERNAME/redundant-obstacle-detection/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/Tariqs28/redundant-obstacle-detection/actions/workflows/tests.yml/badge.svg)
 
 Course project · Frankfurt University of Applied Sciences · Winter semester 2025/26
 Hassan Rauf · Amit Ephraim Sadhu · **Mohd Tariq Khan**
