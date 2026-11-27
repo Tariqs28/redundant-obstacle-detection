@@ -142,12 +142,6 @@ tests/           unit tests for the fusion logic
 - **Python overhead.** A C++ OpenVINO pipeline with asynchronous inference is expected to reach 6–8 FPS.
 - **Similar architectures.** Pairing YOLO with a different family, such as SSD or EfficientDet, would make the two channels more independent.
 
-## My contribution
-
-<!-- Replace with what you actually did in the original project, plus: -->
-<!-- "Re-implemented the pipeline from the study specification in 2026, added the unit tests and CI." -->
-_To be completed._
-
 ## Acknowledgements
 
 Built with [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), [OpenVINO](https://github.com/openvinotoolkit/openvino) / [NNCF](https://github.com/openvinotoolkit/nncf) and [ensemble-boxes](https://github.com/ZFTurbo/Weighted-Boxes-Fusion). Weighted Boxes Fusion: Solovyev, Wang & Gabruseva, *Image and Vision Computing* 107 (2021).
