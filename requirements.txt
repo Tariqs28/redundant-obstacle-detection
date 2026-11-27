@@ -1,0 +1,10 @@
+# Core pipeline (laptop/desktop or Raspberry Pi 5, 64-bit OS)
+ultralytics>=8.3
+openvino>=2024.0
+nncf>=2.10
+ensemble-boxes>=1.0.9
+opencv-python>=4.8
+numpy>=1.26
+# Raspberry Pi camera: install from apt instead of pip
+#   sudo apt install python3-picamera2
+# then create the venv with: python3 -m venv --system-site-packages venv
